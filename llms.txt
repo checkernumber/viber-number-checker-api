@@ -1,0 +1,26 @@
+# CheckNumber Viber Number Checker API
+> Official integration context generated from the checked API expansion manifest.
+
+## Canonical resources
+- [viber](https://docs.checknumber.ai/viber-bulk-number-checker)
+- [viber_active](https://docs.checknumber.ai/viber-activity-checker)
+- [viber_senior](https://docs.checknumber.ai/viber-senior-checker)
+
+## Contract facts
+- API base URL: https://api.checknumber.ai
+- Authentication: `X-API-Key` request header
+- API key environment variable: `CHECKNUMBER_API_KEY`
+- Processing mode: async_bulk
+- Current prices are not embedded; use the official pricing page.
+
+## Products
+- `viber`: Number Checker · input `phone` · fields: number, activated
+- `viber_active`: Activity Checker · input `phone` · fields: number, activated, mid, last_online_time, active_days
+- `viber_senior`: Profile Checker · input `phone` · fields: number, activated, last_online_time, active_days, mid, nickname, person_count, avatar_type, age, skin_color, gender, avatar
+
+## Safety
+- Process only identifiers you are authorized to verify.
+- Do not expose API keys in browser code or commit secrets.
+- An undetermined result is not a confirmed negative.
+
+Last reviewed: 2026-08-18.
